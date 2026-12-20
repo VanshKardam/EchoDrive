@@ -460,8 +460,3 @@ If no LLM API key is configured, `POST /summarize/` returns HTTP `503` and the s
   - `@bull-board/api` and `@bull-board/express` are installed in `server/package.json`, though no `/admin/queues` dashboard route is currently mounted in `server/src/app.js`.
   - Gemini integration in `ai-service/app/services/llm_service.py` initializes `model_name="gemini-3.5-flash"`.
 
----
-
-## Credits
-
-This project is based on [AkhilK004/EchoDrive](https://github.com/AkhilK004/EchoDrive).
