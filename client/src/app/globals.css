@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── CSS Variables ─────────────────────────────────────────────────────────── */
+:root {
+  --sidebar-width: 240px;
+  --topbar-height: 60px;
+}
+
+/* ── Text Selection ─────────────────────────────────────────────────────────── */
+::selection {
+  background-color: #ff90e8; /* neo-pink */
+  color: #000;
+}
+
+/* ── Scrollbar ──────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+::-webkit-scrollbar-track {
+  background: #ffffff;
+  border-left: 4px solid #000;
+  border-top: 4px solid #000;
+}
+::-webkit-scrollbar-thumb {
+  background: #000;
+  border: 2px solid #ffffff;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff90e8;
+  border: 2px solid #000;
+}
+/* ── Utilities ──────────────────────────────────────────────────────────────── */
+@layer utilities {
+  .truncate-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+}
